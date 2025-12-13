@@ -1,5 +1,5 @@
 <?php
-$API_TOKEN = "YOUR_TELEGRAM_BOT_TOKEN";
+$API_TOKEN = "8098141845:AAFi1eWqUcUjoqSqB3ysatU-9aN2or6a13Y";
 $apiURL = "https://api.telegram.org/bot$API_TOKEN/";
 
 function sendMessage($chat_id, $text, $reply_markup=null){
@@ -63,3 +63,4 @@ if(isset($update['message'])){
     } else sendMessage($chat_id,"Iltimos, YouTube, Instagram yoki Facebook link yuboring!");
 }
 ?>
+
